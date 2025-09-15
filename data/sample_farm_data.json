@@ -1,0 +1,16 @@
+[
+  {
+    "farm": "Fresh Farms",
+    "product": "Avocados",
+    "location": "Peru",
+    "harvest_date": "2025-08-20",
+    "status": "Harvested"
+  },
+  {
+    "farm": "Sunrise Growers",
+    "product": "Strawberries",
+    "location": "Florida, USA",
+    "harvest_date": "2025-08-30",
+    "status": "Packed"
+  }
+]
